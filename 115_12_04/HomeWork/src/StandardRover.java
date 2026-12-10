@@ -7,8 +7,9 @@ public class StandardRover extends Rover {
         super(energy, samples);
     }
 
+ // exploreYield：覆寫探索產量方法。一般車每次探索取得 2 份樣本。
     @Override
-protected int exploreYield() {
-    return 2;
-}
+    protected int exploreYield() {
+        return 2;
+    }
 }
